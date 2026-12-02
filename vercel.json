@@ -1,0 +1,1 @@
+{ "redirects": [ { "source": "/((?!api/).*)", "destination": "https://noivos.glcreative.com.br/brenna-junior-050627/", "permanent": false } ] }
